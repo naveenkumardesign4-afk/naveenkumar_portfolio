@@ -385,7 +385,7 @@ for(let k=0;k<2;k++)["Video editing","Motion graphics","AI visuals","Logo animat
  a.append(m,el("span","open tag","Open showreel ↗"));$("#frame").replaceChildren(a);
  let seen=false;const sync=()=>{if(seen&&!still&&$("#modal").hidden)m.play().catch(()=>{});else m.pause()};
  new IntersectionObserver(e=>{seen=e[0].isIntersecting;sync()},{threshold:.2}).observe(a);addEventListener("hashchange",()=>setTimeout(sync))}
-const GM=SITE.gmail?"https://mail.google.com/mail/?view=cm&fs=1&to="+SITE.gmail:"";
+const GM=SITE.gmail?(matchMedia("(pointer:coarse)").matches?"mailto:"+SITE.gmail:"https://mail.google.com/mail/?view=cm&fs=1&to="+SITE.gmail):"";
 [["LinkedIn",SITE.linkedin,"<b>in</b>"],["Behance",SITE.behance,"<b>Be</b>"],["Gmail",GM,'<svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>']].forEach(([k,u,i])=>{const a=el(u?"a":"button","soc");a.innerHTML=i;a.setAttribute("aria-label",k);a.title=k;
  if(u){a.href=u;if(k!=="Gmail"){a.target="_blank";a.rel="noopener"}}else a.onclick=()=>$("#linknote").textContent=k+" link coming soon.";$("#links").append(a)});
 if(SITE.gmail){$("#linknote").textContent=SITE.gmail;$("#linknote").style.userSelect="all"}
