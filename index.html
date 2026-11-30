@@ -1,5 +1,12 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Naveen Kumar Portfolio</title>
+<script>document.addEventListener("DOMContentLoaded",()=>{const A=document.querySelector(".about"),S=A.querySelector(".story"),see=S.querySelector(".btn");
+const row=document.createElement("div");row.className="row";see.before(row);row.append(see);see.style.marginTop="10px";
+row.insertAdjacentHTML("beforeend",'<a class="btn" style="margin-top:10px" href="resume.pdf" target="_blank" rel="noopener">View resume ↗</a>');
+A.insertAdjacentHTML("beforeend",`<article style="grid-column:1/-1;border-left:5px solid var(--li)"><span class="tag">Experience</span><h3>Motion Graphic Artist</h3><p><strong>Mindlogicx LTD</strong> · Feb 2026 – Present</p><p>MediaX department: I create animations and visual content for online video courses, and support educational video production through motion graphics, video editing and AI-assisted design.</p></article>`);
+const box=A.lastElementChild,b=row.lastElementChild,g=document.createElement("span"),r=document.createElement("span");g.className="glow";r.className="rim";g.append(r);box.style.position="relative";box.append(g);
+box.addEventListener("pointermove",e=>{const q=r.getBoundingClientRect();r.style.setProperty("--mx",e.clientX-q.left+"px");r.style.setProperty("--my",e.clientY-q.top+"px")});
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)[b,...box.querySelectorAll("span.tag,h3,p")].forEach(e=>split(e,false))});</script>
 <script>history.scrollRestoration="manual";if(location.hash)history.replaceState(null,"",location.pathname+location.search);addEventListener("load",()=>scrollTo({top:0,behavior:"instant"}));</script>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800;900&family=Roboto:wght@400;500;700&display=swap">
